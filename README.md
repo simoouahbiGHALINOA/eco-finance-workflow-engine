@@ -1,48 +1,21 @@
 # eco-finance-workflow-engine
 
-A state-machine workflow engine with explicit transitions and immutable execution records.
+A deterministic state machine for operational portfolio statement-close workflows.
 
-## Domain
+## What it does
 
-This repository implements a concrete financial operations design around accounts and transaction records.
+Create a workflow with a workflow and portfolio ID, then advance it through `awaiting_reconciliation`, `positions_reconciled`, `cash_reviewed`, `statement_ready`, and `archived`. Only the corresponding documented actions are accepted. Each transition appends an immutable sequence entry. The HTTP API stores workflows in memory and exposes `POST /workflows`, `GET /workflows/{id}`, and `POST /workflows/{id}/transitions`.
 
-## Architecture
+The sample is synthetic and tracks operational status only; it does not publish to external systems, place trades, move funds, accept credentials, or provide investment or credit advice.
 
-- Domain-specific entity validation
-- Atomic JSON persistence with startup recovery
-- Immutable audit history
-- REST-style HTTP endpoints
-- Dependency-free runtime
-- Focused unit/integration tests
-- GitHub Actions CI
-
-## API
-
-Start with:
+## Run and validate
 
 ```powershell
 npm ci
 npm start
-```
-
-- `GET /health`
-- `GET /accounts`
-- `POST /accounts`
-
-Example:
-
-```powershell
-curl.exe -H "Content-Type: application/json" -d "{\"id\":\"demo-1\",\"status\":\"active\"}" http://127.0.0.1:4173/accounts
-```
-
-## Tests
-
-```powershell
-npm ci
 npm test
 npm run check
+npm run build
 ```
 
-## Scope
-
-This is a complete standalone starter with real validation and persistence. It is not a hosted SaaS deployment, and external identity, scaling, and operator integrations are intentionally not included.
+The server binds to `127.0.0.1:4173`. See the [architecture](docs/architecture.md) and [project overview](docs/index.html).
