@@ -95,3 +95,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-finance-workflow-engine) | [README](https://github.com/simoouahbiGHALINOA/eco-finance-workflow-engine#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-finance-workflow-engine/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 💳 Finance Workflow Engine
+
+**About 🏦:** Explicit transition rules and immutable run history 🔁 for financial statement-close tasks. | ECO-SYS
+
+⚙️ **Website:** [https://simoouahbighalinoa.github.io/eco-finance-workflow-engine/](https://simoouahbighalinoa.github.io/eco-finance-workflow-engine/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🥐
+
+🐢 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
